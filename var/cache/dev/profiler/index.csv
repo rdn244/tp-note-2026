@@ -1,0 +1,10 @@
+58d00b,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/,1773306853,,200,request
+19c746,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/,1773308023,,200,request
+5b6452,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308024,7f997e,500,request
+7f997e,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308024,,500,request
+bb2b92,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308278,2d1c16,500,request
+2d1c16,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308278,,500,request
+c03eeb,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308412,d6c808,500,request
+d6c808,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308412,,500,request
+0a7352,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308464,,200,request
+62e96d,172.19.0.1,GET,http://symfony.mmi-troyes.fr:8319/livre,1773308960,,200,request

@@ -1,0 +1,130 @@
+/* --- Variables de design --- */
+:root {
+    --book-primary: #2c3e50;
+    --book-accent: #e67e22;
+    --book-light: #ecf0f1;
+    --book-success: #27ae60;
+    --book-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* --- Mise en page globale --- */
+body {
+    background-color: #f5f6fa;
+    color: var(--book-primary);
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    color: var(--book-primary);
+    border-bottom: 3px solid var(--book-accent);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+/* --- Style du Formulaire de Recherche --- */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--book-shadow);
+    border: none;
+    margin-bottom: 40px;
+}
+
+.form-label {
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: var(--secondary-color);
+}
+
+.form-control {
+    border: 2px solid #eee;
+    border-radius: 8px;
+    padding: 10px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--book-accent);
+    box-shadow: none;
+}
+
+/* --- Boutons --- */
+.btn-primary {
+    background-color: var(--book-accent);
+    border: none;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #d35400;
+    transform: translateY(-2px);
+}
+
+.btn-outline-secondary {
+    border: 2px solid #bdc3c7;
+    border-radius: 8px;
+}
+
+/* --- Tableau des Livres --- */
+.table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden; /* Pour que les coins arrondis fonctionnent */
+    box-shadow: var(--book-shadow);
+}
+
+.table thead {
+    background-color: var(--book-primary);
+    color: white;
+}
+
+.table th {
+    border: none;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.table td {
+    vertical-align: middle;
+    padding: 15px;
+    border-color: #f1f1f1;
+}
+
+.table tbody tr:hover {
+    background-color: #fdf2e9; /* Un léger rappel de la couleur accent */
+}
+
+/* --- Badges de Disponibilité --- */
+.badge {
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+.bg-success {
+    background-color: var(--book-success) !important;
+}
+
+.bg-danger {
+    background-color: #e74c3c !important;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .row.g-3 {
+        flex-direction: column;
+    }
+    .col-md-2 {
+        width: 100%;
+    }
+}
